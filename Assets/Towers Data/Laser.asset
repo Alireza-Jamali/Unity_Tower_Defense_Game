@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c312dabf9954c8e9c793226ff8d435f, type: 3}
+  m_Name: Laser
+  m_EditorClassIdentifier: 
+  Resource: 2500
+  FireRate: 0.3
+  range: 10
+  prefab: {fileID: 3262973930747641010, guid: d6b3d3f8c84e8b54e90aa56f9769b14a, type: 3}
